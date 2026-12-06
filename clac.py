@@ -32,9 +32,9 @@ def get_calendar_service():
     return build("calendar", "v3", credentials=creds)
 
 if __name__ == "__main__":
-    service = get_calendar_service() 
+    cal_serve = get_calendar_service() 
     # quick sanity check 
-    calendars = service.calendarList().list().execute() 
+    calendars = cal_serve.calendarList().list().execute() 
     for c in calendars.get("items", []):
         print(c.get("summary"))
 
