@@ -1,13 +1,18 @@
-# Clac
+# CLAC 
 
-### Command line calendar (Name was born from a typo that ended up sticking)
+A CLI app that allows you to make changes to your Google Calendar. Designed to be used in conjunction with automation workflows.
 
-A CLI calendar app that lets you make changes to your Google Calendar from the command line interface.
+## Run locally
 
-Work in progress. 
+Currently, the project is a single python file. This will change shortly as I would like to run commands such as "clac create-event [x]" etc. 
 
-Will have features: 
+`python clac_cli.py`
 
-- Create / Edit / Delete Events
-- List events per day, list events per week
-- Automatically schedule events based on their duration and what free space is available in the calendar. 
+
+## Tech
+
+- Python
+
+## Project context
+
+Personal project that was created when I wanted to allow my CLI agent to make changes to my Google Calendar.
